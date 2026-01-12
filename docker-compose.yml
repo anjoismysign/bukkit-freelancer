@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  bot:
+    build: .
+    container_name: dizzy-bot
+    volumes:
+      - ./data:/app/data
+    environment:
+      - DISCORD_TOKEN=${DISCORD_TOKEN}
+      - ORCHESTRATOR_API_KEY=${ORCHESTRATOR_API_KEY}
+      - UNDERLYING_API_KEY=${UNDERLYING_API_KEY}
+    restart: unless-stopped

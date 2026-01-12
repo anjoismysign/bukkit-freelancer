@@ -1,0 +1,7 @@
+orchestrator:
+  baseUrl: "https://openrouter.ai/api/v1"
+  modelName: "gpt-oss-120b:free"
+underlying:
+  baseUrl: "https://api.cerebras.ai/v1"
+  modelName: "gpt-oss-120b"
+projectsPath: data/projects
